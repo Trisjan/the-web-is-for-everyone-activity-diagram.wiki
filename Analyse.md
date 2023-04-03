@@ -1,0 +1,1 @@
+Voor deze opdracht heb ik de (intructions.md)[https://github.com/Trisjan/the-web-is-for-everyone-activity-diagram/blob/main/docs/INSTRUCTIONS.md] geanalyseerd.
